@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dharyl Nathaly Baba | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">DN.</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero / Header -->
+  <header>
+    <div class="avatar-wrap">
+      <img src="profile.jpg" alt="Dharyl Nathaly Baba" />
+    </div>
+    <h1>Dharyl Nathaly Baba</h1>
+    <p class="tagline">Web Developer &nbsp;·&nbsp; Visual Graphic Designer</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="showMessage()">Say Hello 👋</button>
+      <button class="btn-outline" onclick="scrollToContact()">Get in Touch</button>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- About -->
+    <section id="about">
+      <div class="section-card">
+        <p class="section-label">Who I am</p>
+        <h2>About Me</h2>
+        <div class="divider"></div>
+        <div class="about-grid">
+          <div class="about-photo">
+            <img src="profile.jpg" alt="Dharyl Nathaly Baba" />
+          </div>
+          <div class="about-text">
+            <p>
+              Hello! I'm Dharyl Nathaly — 19 years old and a proud BSIT student.
+              I have a genuine passion for creating clean, functional websites using
+              HTML, CSS, and JavaScript. Beyond coding, I enjoy expressing ideas
+              visually through graphic design. I'm always eager to learn and grow
+              as a developer and designer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="section-card">
+        <p class="section-label">What I know</p>
+        <h2>Skills</h2>
+        <div class="divider"></div>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-name">HTML</div>
+            <div class="skill-bar-bg"><div class="skill-bar" data-width="85"></div></div>
+            <div class="skill-pct">85%</div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <div class="skill-name">CSS</div>
+            <div class="skill-bar-bg"><div class="skill-bar" data-width="78"></div></div>
+            <div class="skill-pct">78%</div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-bar-bg"><div class="skill-bar" data-width="65"></div></div>
+            <div class="skill-pct">65%</div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🖼️</div>
+            <div class="skill-name">Graphic Design</div>
+            <div class="skill-bar-bg"><div class="skill-bar" data-width="90"></div></div>
+            <div class="skill-pct">90%</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="section-card">
+        <p class="section-label">What I've built</p>
+        <h2>Projects</h2>
+        <div class="divider"></div>
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <span class="project-tag">HTML / CSS</span>
+            <h3>Portfolio Website</h3>
+            <p>A responsive single-page portfolio to showcase my skills, projects, and contact info.</p>
+          </div>
+
+          <div class="project-card">
+            <span class="project-tag">Graphic Design</span>
+            <h3>Brand Identity</h3>
+            <p>Logo and visual identity design created for a student organization project.</p>
+          </div>
+
+          <div class="project-card">
+            <span class="project-tag">JavaScript</span>
+            <h3>JS Mini App</h3>
+            <p>A small interactive web application built using vanilla JavaScript.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-card">
+        <p class="section-label">Reach out</p>
+        <h2>Contact</h2>
+        <div class="divider"></div>
+        <div class="contact-grid">
+
+          <div class="contact-row">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-text">dbaba90@asscat.edu.ph</div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <div class="contact-info-text">09123456789</div>
+            </div>
+          </div>
+
+        </div>
+        <button class="btn-send" onclick="showMessage()">Send a Message 💌</button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <span>Dharyl Nathaly Baba</span> · All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
